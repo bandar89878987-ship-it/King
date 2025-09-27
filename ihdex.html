@@ -1,0 +1,76 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/EHZTXduFm2</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://www.bing.com/images/search?view=detailV2&ccid=vZbQv32O&id=48EC67A79EEF1A9AA59AD97A0AFF896712910E0B&thid=OIP.vZbQv32ORbjlMFRbG8di3QHaEA&mediaurl=https%3A%2F%2Fwww.marefa.org%2Fw%2Fimages%2Fthumb%2F0%2F04%2F%D8%B9%D9%86%D8%B2%D8%A9_(%D9%82%D8%A8%D9%8A%D9%84%D8%A9).jpg%2F640px-%D8%B9%D9%86%D8%B2%D8%A9_(%D9%82%D8%A8%D9%8A%D9%84%D8%A9).jpg&cdnurl=https%3A%2F%2Fth.bing.com%2Fth%2Fid%2FR.bd96d0bf7d8e45b8e530545b1bc762dd%3Frik%3DCw6REmeJ%252fwp62Q%26pid%3DImgRaw%26r%3D0&exph=347&expw=640&q=%D8%B9%D9%84%D9%85+%D8%B9%D9%86%D8%B2%D9%87&form=IRPRST&ck=4F544CB3B55EA84CD199BF80593195CC&selectedindex=3&itb=0&cw=1721&ch=900&ajaxhist=0&ajaxserp=0&vt=0&sim=11') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #070707;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #ff0000; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #ff0000; 
+            text-shadow: 0px 0px 8px #ff0000, 0px 0px 15px #ff0000, 0px 0px 25px #ff0000; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #ff1d1d; 
+            text-shadow: 0px 0px 8px #ff1212, 0px 0px 15px #fb1111, 0px 0px 25px #ff1111; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="https://gifdb.com/images/high/puppet-with-fire-exdjlk4bbjsk381m.gif" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="aa.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+     <div class="text">اما توردها مواريد الابطال ولا استرح وخل المراجل لاهلها</div>
+    <div class="info" id="ip-info">
+        <strong>IP: <span id="ip"></span></strong><br>
+        <span><strong>City:</strong> <span id="city"></span></span><br>
+        <span><strong>Region:</strong> <span id="region"></span></span><br>
+        <span><strong>Country:</strong> <span id="country"></span></span><br>
+        <span><strong>Location:</strong> <span id="loc"></span></span><br>
+        <span><strong>Organization:</strong> <span id="org"></span></span><br>
+        <span><strong>Timezone:</strong> <span id="timezone"></span></span>
+    </div>
+    <div class="text">GG : moon was here : discord.gg/EHZTXduFm2</div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
